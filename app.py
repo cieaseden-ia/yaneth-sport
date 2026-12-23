@@ -8,7 +8,7 @@ client = genai.Client(api_key=os.getenv("yaneth-sport") or os.getenv("GEMINI_API
 
 # Modelo activo principal y de respaldo para el SDK google-genai
 MODELO_ACTIVO = "gemini-2.5-flash"
-MODELO_RESPALDO = "gemini-2.5-flash-preview-09-2025e"
+MODELO_RESPALDO = "gemini-2.5-flash"
 
 # System Prompt estructurado para la Agente Coordinadora Yaneth-Sport y sus 5 especialistas
 SYSTEM_PROMPT = """
